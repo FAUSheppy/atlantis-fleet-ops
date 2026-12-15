@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: atlantis-actions
-          image: registry.services.atlantishq.de/atlantishq/atlantis-status@sha256:b2cd90412d27eecb5dc72d466d1e3c4a39a7fa15147897e4ee7658f17e378378
+          image: registry.services.atlantishq.de/atlantishq/atlantis-status@sha256:36bb7dc14db9df87ed6bde5d42509580cc74a08d840c23b6cbd75925e6f92b8b
           ports:
             - containerPort: 5000
           env:

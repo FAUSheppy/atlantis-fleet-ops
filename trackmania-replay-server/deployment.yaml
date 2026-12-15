@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: trackmania
-          image: registry.services.atlantishq.de/atlantishq/tmnf-replay-server@sha256:52f91ec2555d99aeafbb42404bafb16e04ab402988e9508f3ee98af4fec0a332
+          image: registry.services.atlantishq.de/atlantishq/tmnf-replay-server@sha256:75ffbf34e72f09af6ea873f330a45623e933c2f9bfd05e42972e55f4599f9a7e
           ports:
             - containerPort: 5000
           env:
