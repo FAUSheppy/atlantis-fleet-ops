@@ -2,7 +2,7 @@ services:
   potaris:
     targetPort: 5000
     hostname: potaris.rancher.katzencluster.atlantishq.de
-    image: registry.services.atlantishq.de/atlantishq/potaris-next-gen-web:1.2.18@sha256:cba75e66f18c3374dcfb7f6f6cabb398a36f7c37d3712370c603aac35dd0d3b7
+    image: registry.services.atlantishq.de/atlantishq/potaris-next-gen-web:1.2.19@sha256:4217f26bbf071b752aa81ad394e3ca20e716ea986a1101deb825c60d90065a4e
   ax-films:
     targetPort: 80
     hostname: ax-films.rancher.katzencluster.atlantishq.de
