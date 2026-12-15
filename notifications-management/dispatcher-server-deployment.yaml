@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: event-dispatcher
-          image: registry.services.atlantishq.de/atlantishq/event-dispatcher@sha256:46a7eed53fadf028107283c93d47b217637da1e9a5a7bfe9468f7452ade8da79
+          image: registry.services.atlantishq.de/atlantishq/event-dispatcher@sha256:f0eef816b6e319bfe6650458bab9aa793584dda503bbbe35ca24ff7152fb0f70
           imagePullPolicy: Always
           ports:
             - containerPort: 5000
