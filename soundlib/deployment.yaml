@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: soundlib
-          image: registry.services.atlantishq.de/atlantishq/atlantis-soundlib:latest@sha256:de29f7a6fcd6d2485756c1f92cfb6a2666624219cffe5c41e3fdb4e1d363048d
+          image: registry.services.atlantishq.de/atlantishq/atlantis-soundlib:latest@sha256:7c2695c7cf61c39b00663e2fd93ff062aa449956c34113402825fd637986fd5a
           imagePullPolicy: Always
           ports:
             - containerPort: 5000
