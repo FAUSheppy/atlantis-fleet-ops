@@ -44,7 +44,7 @@ spec:
               path: /
               port: 80
         - name: fa-metrics-server
-          image: registry.services.atlantishq.de/atlantishq/fa-metrics-server:latest@sha256:a479ef58c398da06bee0aa47845fe27fd7c5a39c426e6459dd9a8c9b03bc4177
+          image: registry.services.atlantishq.de/atlantishq/fa-metrics-server:latest@sha256:b225b6c9d67496a0190921178074cb72049eed7d281903d82c897f590763fb5b
           imagePullPolicy: Always
           ports:
             - containerPort: 8080
