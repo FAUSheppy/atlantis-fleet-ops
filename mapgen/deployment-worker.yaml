@@ -23,7 +23,7 @@ spec:
                       - ngb
       containers:
         - name: worker
-          image: registry.services.atlantishq.de/atlantishq/neroxis-mapgen-worker:latest@sha256:c0555924707e857781c63473ce36047db8e1fe530d898fd9503416029c507497
+          image: registry.services.atlantishq.de/atlantishq/neroxis-mapgen-worker:latest@sha256:49e4af0a92a7fde2a5b878e0224fec9d1bf4ea84355da39f91fda9d6db38846b
           imagePullPolicy: Always
           envFrom:
             - secretRef:
